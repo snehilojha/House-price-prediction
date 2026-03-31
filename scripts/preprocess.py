@@ -48,9 +48,9 @@ def handle_missing_values(data):
 
 cols_to_drop = [
     # Identifiers — no predictive value
-    'Order', 'PID','Yr Sold',
-    
-    # Near-constant — flagged in ED
+    'Order', 'PID',
+
+    # Near-constant — flagged in EDA
     'Street', 'Utilities', 'Heating',
     
     # Leakage candidates — describe the transaction not the house
